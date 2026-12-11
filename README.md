@@ -2,6 +2,12 @@
 
 ![Banner](assets/banner.svg)
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 ## Top Serverless App Backend Ecosystem 🌟
 
 **Curated List of SaaS/Hosted Platforms & Open-Source GitHub Projects**
@@ -29,6 +35,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
+- [Support](#support)
 
 ---
 
@@ -117,6 +124,26 @@ The **Backend-as-a-Service (BaaS)** market is estimated at **$8.5B–$12B ARR (2
 ## Disclaimer ⚠️
 
 This list is curated for informational purposes. Pricing, free tier limits, and company valuations are based on publicly available data as of **December 2026** and may change. Always verify current details on vendor websites before making architectural decisions. Inclusion does not imply endorsement.
+
+---
+
+## Star History 📈
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Serverless-App-Backend&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Serverless-App-Backend&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Serverless-App-Backend&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Serverless-App-Backend&type=date&legend=top-left)
+
+---
+
+## Support 💖
+
+Thank you for checking out **Awesome-Serverless-App-Backend**! If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository to show your support
+- 🍴 **Forking** it to create your own curated list
+- 🔗 **Sharing** it with fellow developers and teams
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to fuel more open-source work
+
+Your support keeps this project alive and growing. Every star, share, and contribution matters! 🙏
 
 ---
 
