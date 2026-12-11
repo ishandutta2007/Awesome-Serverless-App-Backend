@@ -66,7 +66,7 @@ The **Backend-as-a-Service (BaaS)** market is estimated at **$8.5B–$12B ARR (2
 
 ## Open-Source GitHub Projects ⭐
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Supabase](https://github.com/supabase/supabase)** | [![GitHub Repo stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers) | Flagship open-source Firebase alternative built around PostgreSQL, PostgREST, GoTrue auth, Realtime Elixir servers, S3-compatible storage, and Deno Edge Functions. |
 | **[Appwrite](https://github.com/appwrite/appwrite)** | [![GitHub Repo stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers) | All-in-one, self-hosted Backend-as-a-Service platform providing databases, 30+ auth methods, file storage with image transformations, messaging, and 15+ function runtimes. |
@@ -94,7 +94,7 @@ The **Backend-as-a-Service (BaaS)** market is estimated at **$8.5B–$12B ARR (2
 | **[ntfy](https://github.com/binwiederhier/ntfy)** | [![GitHub Repo stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers) | Lightweight, self-hosted HTTP-based pub/sub push notification service for mobile and desktop applications. |
 | **[n8n](https://github.com/n8n-io/n8n)** | [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | Visual webhook orchestration, background cron jobs, and third-party SaaS integrations triggered by database events. |
 
-> **Sorting**: Table is sorted by **GitHub stars (descending)** — data fetched via GitHub API. Star badges link directly to each repo's stargazers page. Badge style: `style=social` with `color=white`.
+> **Sorting**: Table is sorted by **GitHub_Stars (descending)** — data fetched via GitHub API. Stars_Badges link directly to each repo's stargazers page. Badge style: `style=social` with `color=white`.
 
 ---
 
