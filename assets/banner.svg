@@ -6,284 +6,143 @@
       <stop offset="50%" style="stop-color:#161b22"/>
       <stop offset="100%" style="stop-color:#0d1117"/>
     </linearGradient>
-    
+
     <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#58a6ff"/>
       <stop offset="50%" style="stop-color:#a371f7"/>
       <stop offset="100%" style="stop-color:#f78166"/>
     </linearGradient>
-    
+
     <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#8b949e"/>
-      <stop offset="100%" style="stop-color:#6e7681"/>
+      <stop offset="0%" style="stop-color:#c9d1d9"/>
+      <stop offset="100%" style="stop-color:#8b949e"/>
     </linearGradient>
-    
+
     <!-- Glow filters -->
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
       <feMerge>
         <feMergeNode in="coloredBlur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    
-    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
       <feMerge>
         <feMergeNode in="coloredBlur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    
-    <!-- Animated gradient for flowing particles -->
+
+    <!-- Animated gradients for flowing orbs -->
     <linearGradient id="particleGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.55">
         <animate attributeName="stop-color" values="#58a6ff;#a371f7;#f78166;#58a6ff" dur="8s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0">
         <animate attributeName="stop-color" values="#a371f7;#f78166;#58a6ff;#a371f7" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
-    
+
     <linearGradient id="particleGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#3fb950;stop-opacity:0.5">
+      <stop offset="0%" style="stop-color:#3fb950;stop-opacity:0.45">
         <animate attributeName="stop-color" values="#3fb950;#58a6ff;#a371f7;#3fb950" dur="10s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0">
         <animate attributeName="stop-color" values="#58a6ff;#a371f7;#3fb950;#58a6ff" dur="10s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
-    
+
     <linearGradient id="particleGradient3" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#d29922;stop-opacity:0.5">
+      <stop offset="0%" style="stop-color:#d29922;stop-opacity:0.45">
         <animate attributeName="stop-color" values="#d29922;#f78166;#3fb950;#d29922" dur="12s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" style="stop-color:#f78166;stop-opacity:0">
         <animate attributeName="stop-color" values="#f78166;#3fb950;#d29922;#f78166" dur="12s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
-    
+
     <!-- Grid pattern -->
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.6"/>
     </pattern>
-    
-    <!-- Animated ring for pulsing effect -->
-    <radialGradient id="pulseGradient" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3">
-        <animate attributeName="stop-opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
-    </radialGradient>
   </defs>
-  
+
   <!-- Background -->
   <rect width="1200" height="300" fill="url(#bgGradient)"/>
   <rect width="1200" height="300" fill="url(#grid)"/>
-  
-  <!-- Animated floating particles/orbs -->
-  <g opacity="0.4">
-    <!-- Particle 1 - flowing from left -->
+
+  <!-- Animated floating particles/orbs (background layer) -->
+  <g opacity="0.35">
+    <!-- Particle 1 -->
     <ellipse cx="150" cy="80" rx="60" ry="30" fill="url(#particleGradient1)">
-      <animate attributeName="cx" values="150;200;150" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
-      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="150;200;150" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
       <animate attributeName="rx" values="60;80;60" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="ry" values="30;40;30" dur="6s" repeatCount="indefinite"/>
     </ellipse>
-    
-    <!-- Particle 2 - center pulsing -->
-    <ellipse cx="600" cy="150" rx="100" ry="50" fill="url(#particleGradient2)">
-      <animate attributeName="rx" values="100;120;100" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="ry" values="50;60;50" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.5;0.3" dur="4s" repeatCount="indefinite"/>
+
+    <!-- Particle 2 -->
+    <ellipse cx="600" cy="150" rx="110" ry="50" fill="url(#particleGradient2)">
+      <animate attributeName="rx" values="110;135;110" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="50;62;50" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;0.45;0.25" dur="4s" repeatCount="indefinite"/>
     </ellipse>
-    
-    <!-- Particle 3 - flowing from right -->
-    <ellipse cx="1050" cy="220" rx="70" ry="35" fill="url(#particleGradient3)">
-      <animate attributeName="cx" values="1050;1000;1050" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
-      <animate attributeName="cy" values="220;240;220" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+
+    <!-- Particle 3 -->
+    <ellipse cx="1050" cy="210" rx="70" ry="35" fill="url(#particleGradient3)">
+      <animate attributeName="cx" values="1050;1000;1050" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="210;230;210" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
       <animate attributeName="rx" values="70;90;70" dur="7s" repeatCount="indefinite"/>
       <animate attributeName="ry" values="35;45;35" dur="7s" repeatCount="indefinite"/>
     </ellipse>
-    
-    <!-- Particle 4 - top right -->
-    <ellipse cx="900" cy="50" rx="40" ry="20" fill="url(#particleGradient1)">
-      <animate attributeName="cx" values="900;950;900" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="50;30;50" dur="5s" repeatCount="indefinite"/>
+
+    <!-- Particle 4 -->
+    <ellipse cx="920" cy="55" rx="45" ry="22" fill="url(#particleGradient1)">
+      <animate attributeName="cx" values="920;960;920" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="55;35;55" dur="5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.2;0.4;0.2" dur="5s" repeatCount="indefinite"/>
     </ellipse>
-    
-    <!-- Particle 5 - bottom left -->
-    <ellipse cx="300" cy="270" rx="50" ry="25" fill="url(#particleGradient2)">
-      <animate attributeName="cx" values="300;250;300" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="270;250;270" dur="8s" repeatCount="indefinite"/>
+
+    <!-- Particle 5 -->
+    <ellipse cx="280" cy="255" rx="50" ry="24" fill="url(#particleGradient2)">
+      <animate attributeName="cx" values="280;240;280" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="255;240;255" dur="8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.25;0.45;0.25" dur="8s" repeatCount="indefinite"/>
     </ellipse>
   </g>
-  
-  <!-- Animated connection lines (subtle) -->
-  <g stroke="#30363d" stroke-width="1" opacity="0.3">
+
+  <!-- Animated connection lines (background layer) -->
+  <g stroke="#30363d" stroke-width="1" stroke-dasharray="6,6" opacity="0.35">
     <line x1="150" y1="80" x2="600" y2="150">
-      <animate attributeName="stroke-dashoffset" values="0;100;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" values="0;48" dur="4s" repeatCount="indefinite"/>
       <animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="8s" repeatCount="indefinite"/>
     </line>
-    <line x1="600" y1="150" x2="1050" y2="220">
-      <animate attributeName="stroke-dashoffset" values="0;100;0" dur="10s" repeatCount="indefinite"/>
+    <line x1="600" y1="150" x2="1050" y2="210">
+      <animate attributeName="stroke-dashoffset" values="0;-48" dur="5s" repeatCount="indefinite"/>
       <animate attributeName="stroke" values="#30363d;#a371f7;#30363d" dur="10s" repeatCount="indefinite"/>
     </line>
-    <line x1="150" y1="80" x2="300" y2="270">
-      <animate attributeName="stroke-dashoffset" values="0;100;0" dur="12s" repeatCount="indefinite"/>
+    <line x1="150" y1="80" x2="280" y2="255">
+      <animate attributeName="stroke-dashoffset" values="0;48" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="stroke" values="#30363d;#3fb950;#30363d" dur="12s" repeatCount="indefinite"/>
     </line>
   </g>
-  
-  <!-- Floating tech pills/cards (animated) -->
-  <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" font-weight="500">
-    <!-- Pill 1 -->
-    <g transform="translate(100, 240)">
-      <rect x="-2" y="-2" width="94" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="4s" repeatCount="indefinite"/>
-      </rect>
-      <text x="45" y="13" text-anchor="middle" fill="#58a6ff" opacity="0.9">BaaS</text>
-    </g>
-    
-    <!-- Pill 2 -->
-    <g transform="translate(220, 240)">
-      <rect x="-2" y="-2" width="100" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="4.5s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#a371f7;#30363d" dur="4.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="50" y="13" text-anchor="middle" fill="#a371f7" opacity="0.9">Serverless</text>
-    </g>
-    
-    <!-- Pill 3 -->
-    <g transform="translate(350, 240)">
-      <rect x="-2" y="-2" width="100" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="5s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#3fb950;#30363d" dur="5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="50" y="13" text-anchor="middle" fill="#3fb950" opacity="0.9">Open Source</text>
-    </g>
-    
-    <!-- Pill 4 -->
-    <g transform="translate(480, 240)">
-      <rect x="-2" y="-2" width="94" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="3.5s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#f78166;#30363d" dur="3.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="47" y="13" text-anchor="middle" fill="#f78166" opacity="0.9">Firebase Alt</text>
-    </g>
-    
-    <!-- Pill 5 -->
-    <g transform="translate(600, 240)">
-      <rect x="-2" y="-2" width="80" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="4.2s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#d29922;#30363d" dur="4.2s" repeatCount="indefinite"/>
-      </rect>
-      <text x="40" y="13" text-anchor="middle" fill="#d29922" opacity="0.9">Self-Hosted</text>
-    </g>
-    
-    <!-- Pill 6 -->
-    <g transform="translate(710, 240)">
-      <rect x="-2" y="-2" width="100" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="3.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#f78166;#30363d" dur="3.8s" repeatCount="indefinite"/>
-      </rect>
-      <text x="50" y="13" text-anchor="middle" fill="#f78166" opacity="0.9">Realtime Sync</text>
-    </g>
-    
-    <!-- Pill 7 -->
-    <g transform="translate(840, 240)">
-      <rect x="-2" y="-2" width="80" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="4.7s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="4.7s" repeatCount="indefinite"/>
-      </rect>
-      <text x="40" y="13" text-anchor="middle" fill="#58a6ff" opacity="0.9">GraphQL</text>
-    </g>
-    
-    <!-- Pill 8 -->
-    <g transform="translate(950, 240)">
-      <rect x="-2" y="-2" width="90" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="4.3s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#a371f7;#30363d" dur="4.3s" repeatCount="indefinite"/>
-      </rect>
-      <text x="45" y="13" text-anchor="middle" fill="#a371f7" opacity="0.9">Edge Functions</text>
-    </g>
-    
-    <!-- Pill 9 -->
-    <g transform="translate(1070, 240)">
-      <rect x="-2" y="-2" width="80" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.8">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="3.9s" repeatCount="indefinite"/>
-        <animate attributeName="stroke" values="#30363d;#3fb950;#30363d" dur="3.9s" repeatCount="indefinite"/>
-      </rect>
-      <text x="40" y="13" text-anchor="middle" fill="#3fb950" opacity="0.9">TypeScript</text>
-    </g>
-  </g>
-  
-  <!-- Main Title - FOREGROUND -->
-  <text x="600" y="105" text-anchor="middle" 
-        font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" 
-        font-size="42" font-weight="700" 
-        fill="url(#titleGradient)" 
-        filter="url(#glow)">
-    Awesome-Serverless-App-Backend
-  </text>
-  
-  <!-- Subtitle - FOREGROUND -->
-  <text x="600" y="145" text-anchor="middle" 
-        font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" 
-        font-size="16" font-weight="400" 
-        fill="url(#subtitleGradient)"
-        filter="url(#softGlow)">
-    Curated BaaS Platforms & Open-Source Projects for Serverless App Backends
-  </text>
-  
-  <!-- Decorative separator line -->
-  <g transform="translate(600, 160)">
-    <line x1="-150" y1="0" x2="150" y2="0" stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6">
-      <animate attributeName="stroke-dasharray" values="0,300;150,150;300,0" dur="3s" repeatCount="indefinite"/>
-    </line>
-    <circle cx="0" cy="0" r="4" fill="url(#titleGradient)" opacity="0.8">
-      <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-  
-  <!-- Stats badges (animated counter-like) -->
-  <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="600" transform="translate(600, 185)">
-    <g transform="translate(-200, 0)">
-      <rect x="-30" y="-8" width="60" height="20" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
-        <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite"/>
-      </rect>
-      <text x="0" y="5" text-anchor="middle" fill="#58a6ff">10+</text>
-    </g>
-    <text x="-160" y="5" text-anchor="middle" fill="#8b949e">Platforms</text>
-    
-    <g transform="translate(-40, 0)">
-      <rect x="-30" y="-8" width="60" height="20" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
-        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.2s" repeatCount="indefinite"/>
-      </rect>
-      <text x="0" y="5" text-anchor="middle" fill="#a371f7">25+</text>
-    </g>
-    <text x="10" y="5" text-anchor="middle" fill="#8b949e">Open-Source</text>
-    
-    <g transform="translate(120, 0)">
-      <rect x="-30" y="-8" width="60" height="20" rx="4" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
-        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.8s" repeatCount="indefinite"/>
-      </rect>
-      <text x="0" y="5" text-anchor="middle" fill="#3fb950">∞</text>
-    </g>
-    <text x="170" y="5" text-anchor="middle" fill="#8b949e">Possibilities</text>
-  </g>
-  
+
+  <!-- Subtle scanning line (behind foreground text) -->
+  <line x1="0" y1="145" x2="1200" y2="145" stroke="#58a6ff" stroke-width="1" opacity="0.12">
+    <animate attributeName="y1" values="60;220;60" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="60;220;60" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.04;0.14;0.04" dur="10s" repeatCount="indefinite"/>
+  </line>
+
   <!-- Bottom subtle wave decoration -->
-  <path d="M0,280 Q300,260 600,280 T1200,280" fill="none" stroke="#21262d" stroke-width="1" opacity="0.3">
-    <animate attributeName="stroke-dashoffset" values="0;500;0" dur="10s" repeatCount="indefinite"/>
+  <path d="M0,282 Q300,266 600,282 T1200,282" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="8,8" opacity="0.35">
+    <animate attributeName="stroke-dashoffset" values="0;64" dur="6s" repeatCount="indefinite"/>
   </path>
-  
+
   <!-- Corner accent marks -->
-  <g stroke="#30363d" stroke-width="2" opacity="0.4">
+  <g stroke="#30363d" stroke-width="2" opacity="0.5">
     <!-- Top-left -->
     <line x1="20" y1="20" x2="60" y2="20"/>
     <line x1="20" y1="20" x2="20" y2="60"/>
@@ -297,11 +156,146 @@
     <line x1="1180" y1="280" x2="1140" y2="280"/>
     <line x1="1180" y1="280" x2="1180" y2="240"/>
   </g>
-  
-  <!-- Animated scanning line (subtle) -->
-  <line x1="0" y1="150" x2="1200" y2="150" stroke="#58a6ff" stroke-width="1" opacity="0.1">
-    <animate attributeName="y1" values="150;145;150" dur="8s" repeatCount="indefinite"/>
-    <animate attributeName="y2" values="150;155;150" dur="8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.05;0.15;0.05" dur="8s" repeatCount="indefinite"/>
-  </line>
+
+  <!-- Floating tech pills (centered row at y=236, clear of title/subtitle) -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="11" font-weight="600">
+    <!-- Pill 1: BaaS (w=66) -->
+    <g transform="translate(80, 236)">
+      <rect x="0" y="0" width="66" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="33" y="16" text-anchor="middle" fill="#58a6ff">BaaS</text>
+    </g>
+
+    <!-- Pill 2: Serverless (w=98) -->
+    <g transform="translate(162, 236)">
+      <rect x="0" y="0" width="98" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#a371f7;#30363d" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="49" y="16" text-anchor="middle" fill="#a371f7">Serverless</text>
+    </g>
+
+    <!-- Pill 3: Open Source (w=104) -->
+    <g transform="translate(276, 236)">
+      <rect x="0" y="0" width="104" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#3fb950;#30363d" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="52" y="16" text-anchor="middle" fill="#3fb950">Open Source</text>
+    </g>
+
+    <!-- Pill 4: Firebase Alt (w=108) -->
+    <g transform="translate(396, 236)">
+      <rect x="0" y="0" width="108" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#f78166;#30363d" dur="3.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="54" y="16" text-anchor="middle" fill="#f78166">Firebase Alt</text>
+    </g>
+
+    <!-- Pill 5: Self-Hosted (w=104) -->
+    <g transform="translate(520, 236)">
+      <rect x="0" y="0" width="104" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#d29922;#30363d" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="52" y="16" text-anchor="middle" fill="#d29922">Self-Hosted</text>
+    </g>
+
+    <!-- Pill 6: Realtime Sync (w=116) -->
+    <g transform="translate(640, 236)">
+      <rect x="0" y="0" width="116" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#f78166;#30363d" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="58" y="16" text-anchor="middle" fill="#f78166">Realtime Sync</text>
+    </g>
+
+    <!-- Pill 7: GraphQL (w=82) -->
+    <g transform="translate(772, 236)">
+      <rect x="0" y="0" width="82" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="4.7s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#58a6ff;#30363d" dur="4.7s" repeatCount="indefinite"/>
+      </rect>
+      <text x="41" y="16" text-anchor="middle" fill="#58a6ff">GraphQL</text>
+    </g>
+
+    <!-- Pill 8: Edge Functions (w=122) -->
+    <g transform="translate(870, 236)">
+      <rect x="0" y="0" width="122" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="4.3s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#a371f7;#30363d" dur="4.3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="61" y="16" text-anchor="middle" fill="#a371f7">Edge Functions</text>
+    </g>
+
+    <!-- Pill 9: TypeScript (w=100) -->
+    <g transform="translate(1008, 236)">
+      <rect x="0" y="0" width="100" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.9s" repeatCount="indefinite"/>
+        <animate attributeName="stroke" values="#30363d;#3fb950;#30363d" dur="3.9s" repeatCount="indefinite"/>
+      </rect>
+      <text x="50" y="16" text-anchor="middle" fill="#3fb950">TypeScript</text>
+    </g>
+  </g>
+
+  <!-- FOREGROUND LAYER: Title, Subtitle, Divider, Stats -->
+  <g>
+    <!-- Main Title -->
+    <text x="600" y="96" text-anchor="middle"
+          font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace"
+          font-size="40" font-weight="700"
+          fill="url(#titleGradient)"
+          filter="url(#glow)">Awesome-Serverless-App-Backend</text>
+
+    <!-- Subtitle -->
+    <text x="600" y="134" text-anchor="middle"
+          font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace"
+          font-size="16" font-weight="400"
+          fill="url(#subtitleGradient)"
+          filter="url(#softGlow)">Curated BaaS Platforms &amp; Open-Source Projects for Serverless App Backends</text>
+
+    <!-- Decorative separator line -->
+    <g transform="translate(600, 156)">
+      <line x1="-160" y1="0" x2="160" y2="0" stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round" opacity="0.7">
+        <animate attributeName="stroke-dasharray" values="0,320;160,160;320,0" dur="3.5s" repeatCount="indefinite"/>
+      </line>
+      <circle cx="0" cy="0" r="4" fill="url(#titleGradient)" opacity="0.9">
+        <animate attributeName="r" values="3.5;5.5;3.5" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Stats badges (well-spaced, no overlap) -->
+    <g font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="12" font-weight="600" transform="translate(600, 190)">
+      <!-- Group 1: 10+ Platforms -->
+      <g transform="translate(-210, 0)">
+        <rect x="-48" y="-12" width="44" height="22" rx="5" fill="#21262d" stroke="#30363d" stroke-width="1">
+          <animate attributeName="opacity" values="0.75;1;0.75" dur="3s" repeatCount="indefinite"/>
+        </rect>
+        <text x="-26" y="3" text-anchor="middle" fill="#58a6ff">10+</text>
+        <text x="4" y="3" text-anchor="start" fill="#8b949e">Platforms</text>
+      </g>
+
+      <!-- Group 2: 25+ Open-Source -->
+      <g transform="translate(-15, 0)">
+        <rect x="-54" y="-12" width="44" height="22" rx="5" fill="#21262d" stroke="#30363d" stroke-width="1">
+          <animate attributeName="opacity" values="0.75;1;0.75" dur="3.2s" repeatCount="indefinite"/>
+        </rect>
+        <text x="-32" y="3" text-anchor="middle" fill="#a371f7">25+</text>
+        <text x="-2" y="3" text-anchor="start" fill="#8b949e">Open-Source</text>
+      </g>
+
+      <!-- Group 3: ∞ Possibilities -->
+      <g transform="translate(185, 0)">
+        <rect x="-48" y="-12" width="38" height="22" rx="5" fill="#21262d" stroke="#30363d" stroke-width="1">
+          <animate attributeName="opacity" values="0.75;1;0.75" dur="2.8s" repeatCount="indefinite"/>
+        </rect>
+        <text x="-29" y="3" text-anchor="middle" fill="#3fb950">∞</text>
+        <text x="-2" y="3" text-anchor="start" fill="#8b949e">Possibilities</text>
+      </g>
+    </g>
+  </g>
 </svg>
